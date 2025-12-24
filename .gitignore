@@ -1,0 +1,13 @@
+# Virtual environment
+.venv/
+
+# PyCharm
+.idea/
+
+# Audio files
+*.wav
+*.mp3
+
+# Temporary files
+temp_subs/
+temp_subtitles.*
